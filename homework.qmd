@@ -1,10 +1,8 @@
 ---
 title: "Homework and project"
-format:
-  html:
-    css: styles.css
-    toc-depth: 2
 ---
+
+![](clemson_coe.png){.logo fig-alt="Clemson University College of Education logo"}
 
 All homework is due in Canvas **before class (7:50 pm)** on the date shown. Late work is not accepted except in an emergency, or when you ask for an extension at least one week ahead. See the [syllabus](syllabus.qmd#late-work).
 
@@ -14,16 +12,19 @@ All homework is due in Canvas **before class (7:50 pm)** on the date shown. Late
 
 | Assignment | Assigned | Due | What you will do | Data | Weight |
 |--------|-----|-----|------------------|------|---:|
-| Homework 1 | Jan 19 | **Feb 2** | Review the evidence behind your chosen instrument | None needed | 12% |
-| Homework 2 | Feb 2 | **Feb 16** | Path analysis | Supplied | 12% |
-| Homework 3 | Feb 16 | **Mar 2** | Confirmatory factor analysis | Supplied | 12% |
-| Homework 4 | Mar 2 | **Mar 23** | Confirmatory factor analysis | Your own | 12% |
-| Homework 5 | Mar 23 | **Apr 6** | Item response theory | Your own | 12% |
+| Formative Assessments | Weekly | **Each Tuesday** | Five questions in Canvas on that week’s recorded lecture | None needed | 25% |
+| Homework 1 | Jan 19 | **Feb 2** | Review the evidence behind your chosen instrument | None needed | 7% |
+| Homework 2 | Feb 2 | **Feb 16** | Path analysis | Supplied | 7% |
+| Homework 3 | Feb 16 | **Mar 2** | Confirmatory factor analysis | Supplied | 7% |
+| Homework 4 | Mar 2 | **Mar 23** | Confirmatory factor analysis | Your own | 7% |
+| Homework 5 | Mar 23 | **Apr 6** | Item response theory | Your own | 7% |
 | Project poster | | **Apr 20** | Present your instrument and results live | Your own | 40% |
 
 :::
 
-Instructions for each assignment will be posted when it is assigned.
+The weight shown for each homework is for that homework alone; the five together count for 35%. There are 12 Formative Assessments, from January 19 to April 13. They count equally, and each is due before class (7:50 pm). There is none on January 12, March 16 (spring break) or April 20.
+
+Instructions for each homework will be posted when it is assigned.
 
 ## Your own data
 

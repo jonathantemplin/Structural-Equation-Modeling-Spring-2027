@@ -21,10 +21,18 @@ website:
         text: Syllabus
       - href: homework.qmd
         text: Homework and project
+    right:
+      - href: https://jonathantemplin.com
+        text: "Jonathan Templin’s main site"
+  page-footer:
+    center: "[Jonathan Templin](https://jonathantemplin.com) · [All courses](https://jonathantemplin.com/teaching.html) · Clemson University · Spring 2027"
 
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: true
+    toc-depth: 2
+    lang: en
 
 editor: visual

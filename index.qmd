@@ -2,11 +2,13 @@
 title: "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)"
 ---
 
+![](clemson_coe.png){.logo fig-alt="Clemson University College of Education logo"}
+
 ## Course Objectives
 
 In this course, you will learn to build, test and explain models for things we cannot observe directly, such as ability, attitudes and well-being. We start with regression and measurement error, move through path analysis, confirmatory factor analysis and item response theory, and finish by joining those pieces into full structural equation models. You will apply each step to an instrument you care about, using your own data.
 
-The course meets live on Tuesdays and includes about two hours of recorded lecture each week, watched before the meeting. Evaluation is based on five homework assignments and an individual project that ends in a live poster session. There is no midterm and no final exam.
+The course meets live on Tuesdays and includes about two hours of recorded lecture each week, watched before the meeting. Evaluation is based on weekly Formative Assessments in Canvas (25%), five homework assignments (35%) and an individual project that ends in a live poster session (40%). There is no midterm and no final exam.
 
 Note: The materials in this course were created by both myself and [Lesa Hoffman](https://www.lesahoffman.com) through years of collaboration. Materials created by Lesa are used with her permission.
 
@@ -29,7 +31,7 @@ We use R with the `lavaan` package, Quarto, and Visual Studio Code. All are free
 ## Course Details
 
 +--------------------------+-----------------------------------------------------------------------------------+
-| Instructor:              | Jonathan Templin                                                                  |
+| Instructor:              | [Jonathan Templin](https://jonathantemplin.com)                                   |
 +--------------------------+-----------------------------------------------------------------------------------+
 | email:                   | [jtempli\@clemson.edu](mailto:jtempli@clemson.edu)                                |
 +--------------------------+-----------------------------------------------------------------------------------+
@@ -50,25 +52,11 @@ We use R with the `lavaan` package, Quarto, and Visual Studio Code. All are free
 
 ## Lecture and Class Files and Links
 
-Watch the videos and do the reading **before** the Tuesday shown. Homework is due in Canvas before class (7:50pm) on the date shown. Lecture slides, R syntax, data files and videos will be posted here week by week. Topics may shift during the semester; changes will be announced in Canvas.
+Watch the videos, do the reading and take that week's Formative Assessment in Canvas **before** the Tuesday shown. Homework is due in Canvas before class (7:50pm) on the date shown. Lecture slides, R syntax, data files and videos will be posted here week by week. Topics may shift during the semester; changes will be announced in Canvas.
 
-```{=html}
-<style>
-table {
-  border-collapse: collapse;
-  width: 100%;
-  border: 1px solid #ddd;
-}
-
-th, td {
-  text-align: left;
-  padding: 16px;
-}
-</style>
-```
-
+::: table-scroll
 +--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
-| # Date | # Topic                                                      | # Readings/Materials                              | # Assignments                               |
+| Date   | Topic                                                        | Readings/Materials                                | Assignments                                 |
 +========+==============================================================+===================================================+=============================================+
 | 12 Jan | Course Launch and Software Setup                             | **Readings**                                      |                                             |
 |        |                                                              |                                                   |                                             |
@@ -206,3 +194,5 @@ th, td {
 |        |                                                              |                                                   |                                             |
 |        |                                                              | -   None                                          |                                             |
 +--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+:::
+

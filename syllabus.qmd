@@ -1,10 +1,6 @@
 ---
 title: "Syllabus"
 subtitle: "EDF 9840 · Spring 2027"
-format:
-  html:
-    css: styles.css
-    toc-depth: 2
 ---
 
 ![](clemson_coe.png){.logo fig-alt="Clemson University College of Education logo"}
@@ -13,7 +9,7 @@ format:
 
 | | |
 |---|---|
-| **Instructor** | Jonathan Templin |
+| **Instructor** | [Jonathan Templin](https://jonathantemplin.com) |
 | **Email** | [jtempli@clemson.edu](mailto:jtempli@clemson.edu) |
 | **Office** | 213C Tillman Hall |
 | **Student hours** | By appointment |
@@ -46,7 +42,7 @@ After completing this course, you will be able to:
 
 ## How the course works
 
-**Before each meeting,** watch that week's videos and do the reading. They introduce the ideas at your own pace.
+**Before each meeting,** watch that week's videos and do the reading. They introduce the ideas at your own pace. Then take the Formative Assessment in Canvas.
 
 **During each meeting,** we use the ideas. You will draw models, interpret output, diagnose problems and defend decisions, usually in pairs or small groups. Bring a laptop.
 
@@ -76,16 +72,19 @@ After completing this course, you will be able to:
 
 | Component | Weight | Due | What it is | Objectives |
 |------------|---:|----|------------------------|------|
-| Homework 1 | 12% | Feb 2 | Review the evidence behind your chosen instrument | 1, 7 |
-| Homework 2 | 12% | Feb 16 | Path analysis, data supplied | 2–5 |
-| Homework 3 | 12% | Mar 2 | Confirmatory factor analysis, data supplied | 2–5 |
-| Homework 4 | 12% | Mar 23 | Confirmatory factor analysis, your data | 2–5, 7 |
-| Homework 5 | 12% | Apr 6 | Item response theory, your data | 2–5, 7 |
+| Formative Assessments | 25% | Weekly, before class | 12 short quizzes in Canvas on the recorded lectures, one for each lecture week | 1–6 |
+| Homework 1 | 7% | Feb 2 | Review the evidence behind your chosen instrument | 1, 7 |
+| Homework 2 | 7% | Feb 16 | Path analysis, data supplied | 2–5 |
+| Homework 3 | 7% | Mar 2 | Confirmatory factor analysis, data supplied | 2–5 |
+| Homework 4 | 7% | Mar 23 | Confirmatory factor analysis, your data | 2–5, 7 |
+| Homework 5 | 7% | Apr 6 | Item response theory, your data | 2–5, 7 |
 | Individual project | 40% | Apr 20 | Poster on your data, presented live | 1–5, 7 |
 
 : {tbl-colwidths="[20,10,11,44,15]"}
 
-There is no midterm and no final exam.
+The five homeworks count for 35% in total. There is no midterm and no final exam.
+
+**Formative Assessments** are short Canvas quizzes with five multiple-choice questions about that week’s recorded lecture, including some `lavaan` syntax. There is one for each lecture week, from January 19 to April 13, and each is due before class (7:50 pm) on Tuesday. All 12 count equally. They show both of us what is clear and what to work on in the live meeting.
 
 **Homework** is due in Canvas before class (7:50 pm) on the date shown. HW4 has an extra week because of spring break. Writing quality counts, because explaining a model is part of the skill.
 
