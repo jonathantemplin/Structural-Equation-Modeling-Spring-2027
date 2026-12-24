@@ -1,5 +1,40 @@
 [
   {
+    "objectID": "homework.html",
+    "href": "homework.html",
+    "title": "Homework and project",
+    "section": "",
+    "text": "All homework is due in Canvas before class (7:50 pm) on the date shown. Late work is not accepted except in an emergency, or when you ask for an extension at least one week ahead. See the syllabus."
+  },
+  {
+    "objectID": "homework.html#dates",
+    "href": "homework.html#dates",
+    "title": "Homework and project",
+    "section": "Dates",
+    "text": "Dates\n\n\n\n\n\n\n\n\n\n\n\n\nAssignment\nAssigned\nDue\nWhat you will do\nData\nWeight\n\n\n\n\nHomework 1\nJan 19\nFeb 2\nReview the evidence behind your chosen instrument\nNone needed\n12%\n\n\nHomework 2\nFeb 2\nFeb 16\nPath analysis\nSupplied\n12%\n\n\nHomework 3\nFeb 16\nMar 2\nConfirmatory factor analysis\nSupplied\n12%\n\n\nHomework 4\nMar 2\nMar 23\nConfirmatory factor analysis\nYour own\n12%\n\n\nHomework 5\nMar 23\nApr 6\nItem response theory\nYour own\n12%\n\n\nProject poster\n\nApr 20\nPresent your instrument and results live\nYour own\n40%\n\n\n\n\nInstructions for each assignment will be posted when it is assigned."
+  },
+  {
+    "objectID": "homework.html#your-own-data",
+    "href": "homework.html#your-own-data",
+    "title": "Homework and project",
+    "section": "Your own data",
+    "text": "Your own data\nYou need your own item-level data: one row for each person and one column for each item, not only total scores.\n\nHow many items: at least six that measure one trait, or enough for a testable two-factor model\nWhat kind: binary or ordinal answers, such as yes/no or a rating scale\nWhen: choose the instrument by January 19 and have the data in hand by March 2\nPrivacy: use only data you have permission to use. Remove names and other identifying information before you open the data with any AI tool\n\nPublic data are fine. Places to look:\n\nInternational Personality Item Pool\nICPSR\nHarvard Dataverse\n\nNo class dataset is offered as a substitute, so talk with me early if finding data is a problem."
+  },
+  {
+    "objectID": "homework.html#how-the-pieces-connect",
+    "href": "homework.html#how-the-pieces-connect",
+    "title": "Homework and project",
+    "section": "How the pieces connect",
+    "text": "How the pieces connect\n\nHomework 1 asks what is already known about your instrument.\nHomework 4 and 5 test it with your data, in two different ways.\nThe poster brings those results together and corrects anything the feedback turned up.\n\nHomework 2 and 3 use supplied data, so you can practice each method before you use it on your own."
+  },
+  {
+    "objectID": "homework.html#using-ai",
+    "href": "homework.html#using-ai",
+    "title": "Homework and project",
+    "section": "Using AI",
+    "text": "Using AI\nThe course agent may write and run R code for you. You choose the models, write the interpretations yourself, and say in each assignment which AI tools you used and for what. The syllabus has the full policy."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)",
@@ -40,5 +75,68 @@
     "title": "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)",
     "section": "Lecture and Class Files and Links",
     "text": "Lecture and Class Files and Links\nWatch the videos and do the reading before the Tuesday shown. Homework is due in Canvas before class (7:50pm) on the date shown. Lecture slides, R syntax, data files and videos will be posted here week by week. Topics may shift during the semester; changes will be announced in Canvas.\n\n\n\n\n\n\n\n\n\n\nDate\nTopic\nReadings/Materials\nAssignments\n\n\n\n\n12 Jan\nCourse Launch and Software Setup\nReadings\n\nNone\n\n\nMaterials\n\nPosted before class\n\n\n\n\n19 Jan\nIntroduction to Latent Trait Measurement Models\nReadings\n\nBrown (2015) Chs. 1-2\n\n\nMaterials\n\nPosted before class\n\nHW1 assigned\n\n\n26 Jan\nClassical Test Theory and Exploratory Factor Analysis\nReadings\n\nMcDonald (1999) Ch. 5\n\n\nMaterials\n\nPosted before class\n\n\n\n\n02 Feb\nPath Analysis 1: Building the Model\nReadings\n\nKaplan (2009) Ch. 2\n\n\nMaterials\n\nPosted before class\n\nHW1 due; HW2 assigned\n\n\n09 Feb\nPath Analysis 2: Evaluating the Model\nReadings\n\nNone\n\n\nMaterials\n\nPosted before class\n\n\n\n\n16 Feb\nConfirmatory Factor Analysis 1: Specification\nReadings\n\nBrown (2015) Ch. 3\n\n\nMaterials\n\nPosted before class\n\nHW2 due; HW3 assigned\n\n\n23 Feb\nConfirmatory Factor Analysis 2: Estimation and Fit\nReadings\n\nBrown (2015) Ch. 4\n\n\nMaterials\n\nPosted before class\n\n\n\n\n02 Mar\nConfirmatory Factor Analysis 3: Full Example and Reliability\nReadings\n\nBrown (2015) Ch. 5\n\n\nMaterials\n\nPosted before class\n\nHW3 due; HW4 assigned; own data in hand\n\n\n09 Mar\nBinary Item Response Theory\nReadings\n\nEmbretson & Reise (2000) Ch. 4\n\n\nMaterials\n\nPosted before class\n\n\n\n\n16 Mar\nSpring Break: No Meeting\n\n\n\n\n23 Mar\nPolytomous Item Response Theory\nReadings\n\nEmbretson & Reise (2000) Ch. 5\n\n\nMaterials\n\nPosted before class\n\nHW4 due; HW5 assigned\n\n\n30 Mar\nHigher-Order and Method Factors\nReadings\n\nBrown (2015) Ch. 6\n\n\nMaterials\n\nPosted before class\n\n\n\n\n06 Apr\nMeasurement Invariance and Differential Item Functioning\nReadings\n\nVandenberg & Lance (2000); Brown (2015) Ch. 7\n\n\nMaterials\n\nPosted before class\n\nHW5 due\n\n\n13 Apr\nStructural Equation Modeling\nReadings\n\nKaplan (2009) Chs. 3-4\n\n\nMaterials\n\nPosted before class\n\nProject check-in\n\n\n20 Apr\nProject Poster Session\nReadings\n\nNone\n\nPoster due"
+  },
+  {
+    "objectID": "syllabus.html#course-information",
+    "href": "syllabus.html#course-information",
+    "title": "Syllabus",
+    "section": "Course information",
+    "text": "Course information\n\n\n\nInstructor\nJonathan Templin\n\n\nEmail\njtempli@clemson.edu\n\n\nOffice\n213C Tillman Hall\n\n\nStudent hours\nBy appointment\n\n\nLive meetings\nTuesdays, 7:50–8:45 pm, Tillman Hall, Room 106\n\n\nOnline portion\nAbout two hours of recorded lecture each week, watched before the Tuesday meeting\n\n\nFirst meeting\nTuesday, January 12, 2027 (no videos due)\n\n\nCredits\n3\n\n\nCourse website\nhttps://jonathantemplin.github.io/Structural-Equation-Modeling-Spring-2027/\n\n\nCanvas\nReadings, assignment submission, grades and announcements"
+  },
+  {
+    "objectID": "syllabus.html#course-description",
+    "href": "syllabus.html#course-description",
+    "title": "Syllabus",
+    "section": "Course description",
+    "text": "Course description\nA comprehensive and critical examination of structural equation modeling (SEM) in educational contexts, integrating its theoretical and statistical foundations with contemporary, advanced techniques and methodological practices. Focuses on the development and testing of both measurement models and full structural models to analyze complex, theory-driven relationships, as well as the core mathematical and statistical theories that drive all SEM procedures.\nIn this section, you will learn to build, test and explain models for things we cannot observe directly, such as ability, attitudes and well-being. We start with regression and measurement error, move through path analysis, confirmatory factor analysis and item response theory, and finish by joining those pieces into full structural equation models. You will apply each step to an instrument you care about, using your own data.\nWhat you should already know: linear models, including regression and ANOVA. Experience with logistic regression helps in the item response theory weeks but is not required. You do not need to be an experienced programmer."
+  },
+  {
+    "objectID": "syllabus.html#learning-objectives",
+    "href": "syllabus.html#learning-objectives",
+    "title": "Syllabus",
+    "section": "Learning objectives",
+    "text": "Learning objectives\nAfter completing this course, you will be able to:\n\nExplain how measurement error affects reliability, statistical power and estimated relationships.\nTranslate a research question into a path diagram, a set of equations and lavaan syntax, and move between the three.\nDetermine whether a model is identified, and choose and justify a way to set the scale of each latent variable.\nEstimate path, confirmatory factor, item response and structural equation models with an estimator that suits the data.\nEvaluate models using global fit, local misfit, parameter estimates and theory, and defend any change you make.\nTest whether an instrument measures the same thing across groups.\nReport a complete measurement or structural analysis clearly, accurately and with its limits stated."
+  },
+  {
+    "objectID": "syllabus.html#how-the-course-works",
+    "href": "syllabus.html#how-the-course-works",
+    "title": "Syllabus",
+    "section": "How the course works",
+    "text": "How the course works\nBefore each meeting, watch that week’s videos and do the reading. They introduce the ideas at your own pace.\nDuring each meeting, we use the ideas. You will draw models, interpret output, diagnose problems and defend decisions, usually in pairs or small groups. Bring a laptop.\nBetween meetings, you work on homework and your project. Expect the recorded lectures and live meeting to take about three hours a week, plus time for reading and assignments."
+  },
+  {
+    "objectID": "syllabus.html#required-materials",
+    "href": "syllabus.html#required-materials",
+    "title": "Syllabus",
+    "section": "Required materials",
+    "text": "Required materials\nReadings. You do not need to buy a textbook. All readings are provided in Canvas.\n\nBrown, T. A. (2015). Confirmatory factor analysis for applied research (2nd ed.). Guilford.\nEmbretson, S. E., & Reise, S. P. (2000). Item response theory for psychologists. Erlbaum.\nKaplan, D. (2009). Structural equation modeling: Foundations and extensions (2nd ed.). Sage.\nMcDonald, R. P. (1999). Test theory: A unified treatment. Erlbaum.\nVandenberg, R. J., & Lance, C. E. (2000). A review and synthesis of the measurement invariance literature: Suggestions, practices, and recommendations for organizational research. Organizational Research Methods, 3(1), 4–69. https://doi.org/10.1177/109442810031002\n\nSoftware. We use R with the lavaan package, Quarto and Visual Studio Code (VS Code). All are free. We set them up together on January 12. You will also use the course agent, an AI assistant that works inside VS Code. You sign in to it with the ChatGPT Edu account that Clemson provides, at no cost to you.\nYour own data. You must bring your own item-level data: one row per person and one column per item, not only total scores.\n\nYou need at least six items measuring one trait, or enough items for a testable two-factor model.\nThe items must be binary or ordinal (for example, yes/no or a rating scale) so that you can use them in HW5.\nChoose your instrument by January 19, when HW1 is assigned. Have the data in hand by March 2, when HW4 is assigned.\nPublicly available data are fine. No class dataset is offered as a substitute, so talk with me early if finding data is a problem.\nUse only data you have permission to use, and remove names and other identifying information before you open the data with the course agent or any other AI tool."
+  },
+  {
+    "objectID": "syllabus.html#grades",
+    "href": "syllabus.html#grades",
+    "title": "Syllabus",
+    "section": "Grades",
+    "text": "Grades\n\n\n\n\n\n\n\n\n\n\nComponent\nWeight\nDue\nWhat it is\nObjectives\n\n\n\n\nHomework 1\n12%\nFeb 2\nReview the evidence behind your chosen instrument\n1, 7\n\n\nHomework 2\n12%\nFeb 16\nPath analysis, data supplied\n2–5\n\n\nHomework 3\n12%\nMar 2\nConfirmatory factor analysis, data supplied\n2–5\n\n\nHomework 4\n12%\nMar 23\nConfirmatory factor analysis, your data\n2–5, 7\n\n\nHomework 5\n12%\nApr 6\nItem response theory, your data\n2–5, 7\n\n\nIndividual project\n40%\nApr 20\nPoster on your data, presented live\n1–5, 7\n\n\n\nThere is no midterm and no final exam.\nHomework is due in Canvas before class (7:50 pm) on the date shown. HW4 has an extra week because of spring break. Writing quality counts, because explaining a model is part of the skill.\nThe project brings your work together. You will use your instrument and data from HW1, HW4 and HW5, correct anything the feedback turned up, and present the result as a poster on April 20. Classmates will visit your poster and give feedback. We will do a short project check-in on April 13. The poster rubric will be posted in Canvas by March 23.\n\nGrading scale\n\n\n\nLetter\nPercentage\n\nLetter\nPercentage\n\n\n\n\nA\n93–100\n\nB–\n80–82\n\n\nA–\n90–92\n\nC+\n77–79\n\n\nB+\n87–89\n\nC\n73–76\n\n\nB\n83–86\n\nC–\n70–72\n\n\n\n\n\nF\nBelow 70\n\n\n\nThis course uses plus and minus grades. Final percentages are rounded to the nearest whole number. The Graduate School requires at least a C– in any course that counts toward a degree; your program may require more.\nFeedback. I aim to return graded work within two weeks, so you can use the comments on the next assignment."
+  },
+  {
+    "objectID": "syllabus.html#course-policies",
+    "href": "syllabus.html#course-policies",
+    "title": "Syllabus",
+    "section": "Course policies",
+    "text": "Course policies\n\nLate work\nHomework is not accepted late, so that everyone can get prompt feedback. If you know about a conflict, such as a conference or family obligation, ask for an extension at least one week before the due date. Late work because of an emergency is accepted; contact me as soon as you can.\n\n\nAttendance and absences\nLive meetings are short and built around working together, so please plan to attend all of them. Attendance is not graded. If you must miss one, tell me beforehand when possible and use the Notification of Absence tool in Canvas. You are responsible for that week’s activity.\nThe Graduate School requires you to attend the first meeting on January 12. If you cannot, contact me before then to say you plan to stay in the course. A student who neither attends nor contacts me may be dropped from the roll.\nThe April 20 poster session is a graded event. Tell me as early as possible if you have a conflict.\n\n\nUse of artificial intelligence\nAI is built into this course. The course agent writes and runs R code for you. You make the modeling decisions, and you explain what they mean.\n\n\n\n\n\n\n\nAllowed\nUsing the course agent to write, run, check and explain code; asking it questions about a method; using spelling and grammar checkers\n\n\nNot allowed\nHaving any AI tool choose your model for you, write your interpretations or conclusions, or write homework or poster text that you submit as your own\n\n\nAlways required\nA short note in each assignment saying which AI tools you used and for what; checking that the output is correct\n\n\n\nYou are responsible for everything you submit. I may ask you to explain any part of your work in person, and your explanation can affect the grade. AI tools make mistakes, including confident ones, so check their claims against your output and the readings. Never give an AI tool data that could identify a person.\nThis policy exists because AI can now write the code, but it cannot take responsibility for whether a model makes sense. That judgment is what this course teaches. Suspected violations will be handled through the Academic Integrity process in the Graduate School Policies and Procedures Handbook.\n\n\nWorking together\nTalk with classmates about ideas, models and output. Everything you submit must be your own writing and your own analysis.\n\n\nWeather and emergencies\nIf class is canceled, any assignment due that day is due at the next class meeting unless I tell you otherwise by email or Canvas.\n\n\nIncomplete grades\nAn incomplete is possible only when a small part of the work remains and you are likely to finish it successfully. Talk with me before the end of the semester.\n\n\nUniversity policies\nClemson’s policies on academic integrity, accessibility, Title IX and emergency preparedness appear in this course’s Simple Syllabus page in Canvas. If you need accommodations, contact Student Accessibility Services and then talk with me early in the semester."
+  },
+  {
+    "objectID": "syllabus.html#schedule",
+    "href": "syllabus.html#schedule",
+    "title": "Syllabus",
+    "section": "Schedule",
+    "text": "Schedule\nWatch the videos and do the reading before the Tuesday shown. Topics may shift; changes will be announced in Canvas.\n\n\n\n\n\n\n\n\n\n\nWeek\nTuesday\nTopic\nReading\nHomework\n\n\n\n\n1\nJan 12\nCourse launch and software setup\nNone\n\n\n\n2\nJan 19\nIntroduction to latent trait measurement models\nBrown Chs. 1–2\nHW1 assigned\n\n\n3\nJan 26\nClassical test theory and exploratory factor analysis\nMcDonald Ch. 5\n\n\n\n4\nFeb 2\nPath analysis 1: building the model\nKaplan Ch. 2\nHW1 due; HW2 assigned\n\n\n5\nFeb 9\nPath analysis 2: evaluating the model\nNone\n\n\n\n6\nFeb 16\nConfirmatory factor analysis 1: specification\nBrown Ch. 3\nHW2 due; HW3 assigned\n\n\n7\nFeb 23\nConfirmatory factor analysis 2: estimation and fit\nBrown Ch. 4\n\n\n\n8\nMar 2\nConfirmatory factor analysis 3: full example and reliability\nBrown Ch. 5\nHW3 due; HW4 assigned; own data in hand\n\n\n9\nMar 9\nBinary item response theory\nEmbretson & Reise Ch. 4\n\n\n\n\nMar 16\nSpring break: no meeting (March 15–19)\n\n\n\n\n10\nMar 23\nPolytomous item response theory\nEmbretson & Reise Ch. 5\nHW4 due; HW5 assigned\n\n\n11\nMar 30\nHigher-order and method factors\nBrown Ch. 6\n\n\n\n12\nApr 6\nMeasurement invariance and differential item functioning\nVandenberg & Lance; Brown Ch. 7\nHW5 due\n\n\n13\nApr 13\nStructural equation modeling; project check-in\nKaplan Chs. 3–4\n\n\n\n14\nApr 20\nProject poster session\nNone\nPoster due\n\n\n\nUniversity dates: last day to add a class, January 12; last day to drop without a W, January 20; last day to withdraw without a final grade, March 12."
+  },
+  {
+    "objectID": "syllabus.html#acknowledgment",
+    "href": "syllabus.html#acknowledgment",
+    "title": "Syllabus",
+    "section": "Acknowledgment",
+    "text": "Acknowledgment\nSome course materials were created by or with Lesa Hoffman and are used with her permission."
   }
 ]

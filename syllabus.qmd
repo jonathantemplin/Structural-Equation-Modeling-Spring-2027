@@ -1,0 +1,182 @@
+---
+title: "Syllabus"
+subtitle: "EDF 9840 · Spring 2027"
+format:
+  html:
+    css: styles.css
+    toc-depth: 2
+---
+
+![](clemson_coe.png){.logo fig-alt="Clemson University College of Education logo"}
+
+## Course information
+
+| | |
+|---|---|
+| **Instructor** | Jonathan Templin |
+| **Email** | [jtempli@clemson.edu](mailto:jtempli@clemson.edu) |
+| **Office** | 213C Tillman Hall |
+| **Student hours** | By appointment |
+| **Live meetings** | Tuesdays, 7:50–8:45 pm, Tillman Hall, Room 106 |
+| **Online portion** | About two hours of recorded lecture each week, watched before the Tuesday meeting |
+| **First meeting** | Tuesday, January 12, 2027 (no videos due) |
+| **Credits** | 3 |
+| **Course website** | <https://jonathantemplin.github.io/Structural-Equation-Modeling-Spring-2027/> |
+| **Canvas** | Readings, assignment submission, grades and announcements |
+
+## Course description
+
+A comprehensive and critical examination of structural equation modeling (SEM) in educational contexts, integrating its theoretical and statistical foundations with contemporary, advanced techniques and methodological practices. Focuses on the development and testing of both measurement models and full structural models to analyze complex, theory-driven relationships, as well as the core mathematical and statistical theories that drive all SEM procedures.
+
+In this section, you will learn to build, test and explain models for things we cannot observe directly, such as ability, attitudes and well-being. We start with regression and measurement error, move through path analysis, confirmatory factor analysis and item response theory, and finish by joining those pieces into full structural equation models. You will apply each step to an instrument you care about, using your own data.
+
+**What you should already know:** linear models, including regression and ANOVA. Experience with logistic regression helps in the item response theory weeks but is not required. You do not need to be an experienced programmer.
+
+## Learning objectives
+
+After completing this course, you will be able to:
+
+1. Explain how measurement error affects reliability, statistical power and estimated relationships.
+2. Translate a research question into a path diagram, a set of equations and `lavaan` syntax, and move between the three.
+3. Determine whether a model is identified, and choose and justify a way to set the scale of each latent variable.
+4. Estimate path, confirmatory factor, item response and structural equation models with an estimator that suits the data.
+5. Evaluate models using global fit, local misfit, parameter estimates and theory, and defend any change you make.
+6. Test whether an instrument measures the same thing across groups.
+7. Report a complete measurement or structural analysis clearly, accurately and with its limits stated.
+
+## How the course works
+
+**Before each meeting,** watch that week's videos and do the reading. They introduce the ideas at your own pace.
+
+**During each meeting,** we use the ideas. You will draw models, interpret output, diagnose problems and defend decisions, usually in pairs or small groups. Bring a laptop.
+
+**Between meetings,** you work on homework and your project. Expect the recorded lectures and live meeting to take about three hours a week, plus time for reading and assignments.
+
+## Required materials
+
+**Readings.** You do not need to buy a textbook. All readings are provided in Canvas.
+
+- Brown, T. A. (2015). *Confirmatory factor analysis for applied research* (2nd ed.). Guilford.
+- Embretson, S. E., & Reise, S. P. (2000). *Item response theory for psychologists*. Erlbaum.
+- Kaplan, D. (2009). *Structural equation modeling: Foundations and extensions* (2nd ed.). Sage.
+- McDonald, R. P. (1999). *Test theory: A unified treatment*. Erlbaum.
+- Vandenberg, R. J., & Lance, C. E. (2000). A review and synthesis of the measurement invariance literature: Suggestions, practices, and recommendations for organizational research. *Organizational Research Methods, 3*(1), 4–69. <https://doi.org/10.1177/109442810031002>
+
+**Software.** We use R with the `lavaan` package, Quarto and Visual Studio Code (VS Code). All are free. We set them up together on January 12. You will also use the course agent, an AI assistant that works inside VS Code. You sign in to it with the ChatGPT Edu account that Clemson provides, at no cost to you.
+
+**Your own data.** You must bring your own item-level data: one row per person and one column per item, not only total scores.
+
+- You need at least six items measuring one trait, or enough items for a testable two-factor model.
+- The items must be binary or ordinal (for example, yes/no or a rating scale) so that you can use them in HW5.
+- Choose your instrument by **January 19**, when HW1 is assigned. Have the data in hand by **March 2**, when HW4 is assigned.
+- Publicly available data are fine. No class dataset is offered as a substitute, so talk with me early if finding data is a problem.
+- Use only data you have permission to use, and remove names and other identifying information before you open the data with the course agent or any other AI tool.
+
+## Grades
+
+| Component | Weight | Due | What it is | Objectives |
+|------------|---:|----|------------------------|------|
+| Homework 1 | 12% | Feb 2 | Review the evidence behind your chosen instrument | 1, 7 |
+| Homework 2 | 12% | Feb 16 | Path analysis, data supplied | 2–5 |
+| Homework 3 | 12% | Mar 2 | Confirmatory factor analysis, data supplied | 2–5 |
+| Homework 4 | 12% | Mar 23 | Confirmatory factor analysis, your data | 2–5, 7 |
+| Homework 5 | 12% | Apr 6 | Item response theory, your data | 2–5, 7 |
+| Individual project | 40% | Apr 20 | Poster on your data, presented live | 1–5, 7 |
+
+: {tbl-colwidths="[20,10,11,44,15]"}
+
+There is no midterm and no final exam.
+
+**Homework** is due in Canvas before class (7:50 pm) on the date shown. HW4 has an extra week because of spring break. Writing quality counts, because explaining a model is part of the skill.
+
+**The project** brings your work together. You will use your instrument and data from HW1, HW4 and HW5, correct anything the feedback turned up, and present the result as a poster on April 20. Classmates will visit your poster and give feedback. We will do a short project check-in on April 13. The poster rubric will be posted in Canvas by March 23.
+
+### Grading scale
+
+| Letter | Percentage | | Letter | Percentage |
+|---|---|---|---|---|
+| A | 93–100 | | B– | 80–82 |
+| A– | 90–92 | | C+ | 77–79 |
+| B+ | 87–89 | | C | 73–76 |
+| B | 83–86 | | C– | 70–72 |
+| | | | F | Below 70 |
+
+This course uses plus and minus grades. Final percentages are rounded to the nearest whole number. The Graduate School requires at least a C– in any course that counts toward a degree; your program may require more.
+
+**Feedback.** I aim to return graded work within two weeks, so you can use the comments on the next assignment.
+
+## Course policies
+
+### Late work
+
+Homework is not accepted late, so that everyone can get prompt feedback. If you know about a conflict, such as a conference or family obligation, ask for an extension at least one week before the due date. Late work because of an emergency is accepted; contact me as soon as you can.
+
+### Attendance and absences
+
+Live meetings are short and built around working together, so please plan to attend all of them. Attendance is not graded. If you must miss one, tell me beforehand when possible and use the Notification of Absence tool in Canvas. You are responsible for that week's activity.
+
+The Graduate School requires you to attend the first meeting on January 12. If you cannot, contact me before then to say you plan to stay in the course. A student who neither attends nor contacts me may be dropped from the roll.
+
+The April 20 poster session is a graded event. Tell me as early as possible if you have a conflict.
+
+### Use of artificial intelligence
+
+AI is built into this course. The course agent writes and runs R code for you. **You make the modeling decisions, and you explain what they mean.**
+
+| | |
+|-----|--------------------|
+| **Allowed** | Using the course agent to write, run, check and explain code; asking it questions about a method; using spelling and grammar checkers |
+| **Not allowed** | Having any AI tool choose your model for you, write your interpretations or conclusions, or write homework or poster text that you submit as your own |
+| **Always required** | A short note in each assignment saying which AI tools you used and for what; checking that the output is correct |
+
+: {tbl-colwidths="[20,80]"}
+
+You are responsible for everything you submit. I may ask you to explain any part of your work in person, and your explanation can affect the grade. AI tools make mistakes, including confident ones, so check their claims against your output and the readings. Never give an AI tool data that could identify a person.
+
+This policy exists because AI can now write the code, but it cannot take responsibility for whether a model makes sense. That judgment is what this course teaches. Suspected violations will be handled through the Academic Integrity process in the Graduate School Policies and Procedures Handbook.
+
+### Working together
+
+Talk with classmates about ideas, models and output. Everything you submit must be your own writing and your own analysis.
+
+### Weather and emergencies
+
+If class is canceled, any assignment due that day is due at the next class meeting unless I tell you otherwise by email or Canvas.
+
+### Incomplete grades
+
+An incomplete is possible only when a small part of the work remains and you are likely to finish it successfully. Talk with me before the end of the semester.
+
+### University policies
+
+Clemson's policies on academic integrity, accessibility, Title IX and emergency preparedness appear in this course's Simple Syllabus page in Canvas. If you need accommodations, contact Student Accessibility Services and then talk with me early in the semester.
+
+## Schedule
+
+Watch the videos and do the reading **before** the Tuesday shown. Topics may shift; changes will be announced in Canvas.
+
+| Week | Tuesday | Topic | Reading | Homework |
+|--:|----|----------------|----------|----------|
+| 1 | Jan 12 | Course launch and software setup | None | |
+| 2 | Jan 19 | Introduction to latent trait measurement models | Brown Chs. 1–2 | HW1 assigned |
+| 3 | Jan 26 | Classical test theory and exploratory factor analysis | McDonald Ch. 5 | |
+| 4 | Feb 2 | Path analysis 1: building the model | Kaplan Ch. 2 | **HW1 due**; HW2 assigned |
+| 5 | Feb 9 | Path analysis 2: evaluating the model | None | |
+| 6 | Feb 16 | Confirmatory factor analysis 1: specification | Brown Ch. 3 | **HW2 due**; HW3 assigned |
+| 7 | Feb 23 | Confirmatory factor analysis 2: estimation and fit | Brown Ch. 4 | |
+| 8 | Mar 2 | Confirmatory factor analysis 3: full example and reliability | Brown Ch. 5 | **HW3 due**; HW4 assigned; own data in hand |
+| 9 | Mar 9 | Binary item response theory | Embretson & Reise Ch. 4 | |
+| | Mar 16 | **Spring break: no meeting** (March 15–19) | | |
+| 10 | Mar 23 | Polytomous item response theory | Embretson & Reise Ch. 5 | **HW4 due**; HW5 assigned |
+| 11 | Mar 30 | Higher-order and method factors | Brown Ch. 6 | |
+| 12 | Apr 6 | Measurement invariance and differential item functioning | Vandenberg & Lance; Brown Ch. 7 | **HW5 due** |
+| 13 | Apr 13 | Structural equation modeling; project check-in | Kaplan Chs. 3–4 | |
+| 14 | Apr 20 | **Project poster session** | None | **Poster due** |
+
+: {tbl-colwidths="[8,11,37,22,22]"}
+
+**University dates:** last day to add a class, January 12; last day to drop without a W, January 20; last day to withdraw without a final grade, March 12.
+
+## Acknowledgment
+
+Some course materials were created by or with [Lesa Hoffman](https://www.lesahoffman.com) and are used with her permission.

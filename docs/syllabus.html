@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Syllabus – Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">EDF 9840</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./syllabus.html" aria-current="page"> 
+<span class="menu-text">Syllabus</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./homework.html"> 
+<span class="menu-text">Homework and project</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#course-information" id="toc-course-information" class="nav-link active" data-scroll-target="#course-information">Course information</a></li>
+  <li><a href="#course-description" id="toc-course-description" class="nav-link" data-scroll-target="#course-description">Course description</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#how-the-course-works" id="toc-how-the-course-works" class="nav-link" data-scroll-target="#how-the-course-works">How the course works</a></li>
+  <li><a href="#required-materials" id="toc-required-materials" class="nav-link" data-scroll-target="#required-materials">Required materials</a></li>
+  <li><a href="#grades" id="toc-grades" class="nav-link" data-scroll-target="#grades">Grades</a></li>
+  <li><a href="#course-policies" id="toc-course-policies" class="nav-link" data-scroll-target="#course-policies">Course policies</a></li>
+  <li><a href="#schedule" id="toc-schedule" class="nav-link" data-scroll-target="#schedule">Schedule</a></li>
+  <li><a href="#acknowledgment" id="toc-acknowledgment" class="nav-link" data-scroll-target="#acknowledgment">Acknowledgment</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Syllabus</h1>
+<p class="subtitle lead">EDF 9840 · Spring 2027</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="clemson_coe.png" class="logo img-fluid" alt="Clemson University College of Education logo"></p>
+<section id="course-information" class="level2">
+<h2 class="anchored" data-anchor-id="course-information">Course information</h2>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td><strong>Instructor</strong></td>
+<td>Jonathan Templin</td>
+</tr>
+<tr class="even">
+<td><strong>Email</strong></td>
+<td><a href="mailto:jtempli@clemson.edu">jtempli@clemson.edu</a></td>
+</tr>
+<tr class="odd">
+<td><strong>Office</strong></td>
+<td>213C Tillman Hall</td>
+</tr>
+<tr class="even">
+<td><strong>Student hours</strong></td>
+<td>By appointment</td>
+</tr>
+<tr class="odd">
+<td><strong>Live meetings</strong></td>
+<td>Tuesdays, 7:50–8:45 pm, Tillman Hall, Room 106</td>
+</tr>
+<tr class="even">
+<td><strong>Online portion</strong></td>
+<td>About two hours of recorded lecture each week, watched before the Tuesday meeting</td>
+</tr>
+<tr class="odd">
+<td><strong>First meeting</strong></td>
+<td>Tuesday, January 12, 2027 (no videos due)</td>
+</tr>
+<tr class="even">
+<td><strong>Credits</strong></td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td><strong>Course website</strong></td>
+<td><a href="https://jonathantemplin.github.io/Structural-Equation-Modeling-Spring-2027/" class="uri">https://jonathantemplin.github.io/Structural-Equation-Modeling-Spring-2027/</a></td>
+</tr>
+<tr class="even">
+<td><strong>Canvas</strong></td>
+<td>Readings, assignment submission, grades and announcements</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="course-description" class="level2">
+<h2 class="anchored" data-anchor-id="course-description">Course description</h2>
+<p>A comprehensive and critical examination of structural equation modeling (SEM) in educational contexts, integrating its theoretical and statistical foundations with contemporary, advanced techniques and methodological practices. Focuses on the development and testing of both measurement models and full structural models to analyze complex, theory-driven relationships, as well as the core mathematical and statistical theories that drive all SEM procedures.</p>
+<p>In this section, you will learn to build, test and explain models for things we cannot observe directly, such as ability, attitudes and well-being. We start with regression and measurement error, move through path analysis, confirmatory factor analysis and item response theory, and finish by joining those pieces into full structural equation models. You will apply each step to an instrument you care about, using your own data.</p>
+<p><strong>What you should already know:</strong> linear models, including regression and ANOVA. Experience with logistic regression helps in the item response theory weeks but is not required. You do not need to be an experienced programmer.</p>
+</section>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<p>After completing this course, you will be able to:</p>
+<ol type="1">
+<li>Explain how measurement error affects reliability, statistical power and estimated relationships.</li>
+<li>Translate a research question into a path diagram, a set of equations and <code>lavaan</code> syntax, and move between the three.</li>
+<li>Determine whether a model is identified, and choose and justify a way to set the scale of each latent variable.</li>
+<li>Estimate path, confirmatory factor, item response and structural equation models with an estimator that suits the data.</li>
+<li>Evaluate models using global fit, local misfit, parameter estimates and theory, and defend any change you make.</li>
+<li>Test whether an instrument measures the same thing across groups.</li>
+<li>Report a complete measurement or structural analysis clearly, accurately and with its limits stated.</li>
+</ol>
+</section>
+<section id="how-the-course-works" class="level2">
+<h2 class="anchored" data-anchor-id="how-the-course-works">How the course works</h2>
+<p><strong>Before each meeting,</strong> watch that week’s videos and do the reading. They introduce the ideas at your own pace.</p>
+<p><strong>During each meeting,</strong> we use the ideas. You will draw models, interpret output, diagnose problems and defend decisions, usually in pairs or small groups. Bring a laptop.</p>
+<p><strong>Between meetings,</strong> you work on homework and your project. Expect the recorded lectures and live meeting to take about three hours a week, plus time for reading and assignments.</p>
+</section>
+<section id="required-materials" class="level2">
+<h2 class="anchored" data-anchor-id="required-materials">Required materials</h2>
+<p><strong>Readings.</strong> You do not need to buy a textbook. All readings are provided in Canvas.</p>
+<ul>
+<li>Brown, T. A. (2015). <em>Confirmatory factor analysis for applied research</em> (2nd ed.). Guilford.</li>
+<li>Embretson, S. E., &amp; Reise, S. P. (2000). <em>Item response theory for psychologists</em>. Erlbaum.</li>
+<li>Kaplan, D. (2009). <em>Structural equation modeling: Foundations and extensions</em> (2nd ed.). Sage.</li>
+<li>McDonald, R. P. (1999). <em>Test theory: A unified treatment</em>. Erlbaum.</li>
+<li>Vandenberg, R. J., &amp; Lance, C. E. (2000). A review and synthesis of the measurement invariance literature: Suggestions, practices, and recommendations for organizational research. <em>Organizational Research Methods, 3</em>(1), 4–69. <a href="https://doi.org/10.1177/109442810031002" class="uri">https://doi.org/10.1177/109442810031002</a></li>
+</ul>
+<p><strong>Software.</strong> We use R with the <code>lavaan</code> package, Quarto and Visual Studio Code (VS Code). All are free. We set them up together on January 12. You will also use the course agent, an AI assistant that works inside VS Code. You sign in to it with the ChatGPT Edu account that Clemson provides, at no cost to you.</p>
+<p><strong>Your own data.</strong> You must bring your own item-level data: one row per person and one column per item, not only total scores.</p>
+<ul>
+<li>You need at least six items measuring one trait, or enough items for a testable two-factor model.</li>
+<li>The items must be binary or ordinal (for example, yes/no or a rating scale) so that you can use them in HW5.</li>
+<li>Choose your instrument by <strong>January 19</strong>, when HW1 is assigned. Have the data in hand by <strong>March 2</strong>, when HW4 is assigned.</li>
+<li>Publicly available data are fine. No class dataset is offered as a substitute, so talk with me early if finding data is a problem.</li>
+<li>Use only data you have permission to use, and remove names and other identifying information before you open the data with the course agent or any other AI tool.</li>
+</ul>
+</section>
+<section id="grades" class="level2">
+<h2 class="anchored" data-anchor-id="grades">Grades</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 10%">
+<col style="width: 11%">
+<col style="width: 44%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Component</th>
+<th style="text-align: right;">Weight</th>
+<th>Due</th>
+<th>What it is</th>
+<th>Objectives</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Homework 1</td>
+<td style="text-align: right;">12%</td>
+<td>Feb 2</td>
+<td>Review the evidence behind your chosen instrument</td>
+<td>1, 7</td>
+</tr>
+<tr class="even">
+<td>Homework 2</td>
+<td style="text-align: right;">12%</td>
+<td>Feb 16</td>
+<td>Path analysis, data supplied</td>
+<td>2–5</td>
+</tr>
+<tr class="odd">
+<td>Homework 3</td>
+<td style="text-align: right;">12%</td>
+<td>Mar 2</td>
+<td>Confirmatory factor analysis, data supplied</td>
+<td>2–5</td>
+</tr>
+<tr class="even">
+<td>Homework 4</td>
+<td style="text-align: right;">12%</td>
+<td>Mar 23</td>
+<td>Confirmatory factor analysis, your data</td>
+<td>2–5, 7</td>
+</tr>
+<tr class="odd">
+<td>Homework 5</td>
+<td style="text-align: right;">12%</td>
+<td>Apr 6</td>
+<td>Item response theory, your data</td>
+<td>2–5, 7</td>
+</tr>
+<tr class="even">
+<td>Individual project</td>
+<td style="text-align: right;">40%</td>
+<td>Apr 20</td>
+<td>Poster on your data, presented live</td>
+<td>1–5, 7</td>
+</tr>
+</tbody>
+</table>
+<p>There is no midterm and no final exam.</p>
+<p><strong>Homework</strong> is due in Canvas before class (7:50 pm) on the date shown. HW4 has an extra week because of spring break. Writing quality counts, because explaining a model is part of the skill.</p>
+<p><strong>The project</strong> brings your work together. You will use your instrument and data from HW1, HW4 and HW5, correct anything the feedback turned up, and present the result as a poster on April 20. Classmates will visit your poster and give feedback. We will do a short project check-in on April 13. The poster rubric will be posted in Canvas by March 23.</p>
+<section id="grading-scale" class="level3">
+<h3 class="anchored" data-anchor-id="grading-scale">Grading scale</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Letter</th>
+<th>Percentage</th>
+<th></th>
+<th>Letter</th>
+<th>Percentage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>93–100</td>
+<td></td>
+<td>B–</td>
+<td>80–82</td>
+</tr>
+<tr class="even">
+<td>A–</td>
+<td>90–92</td>
+<td></td>
+<td>C+</td>
+<td>77–79</td>
+</tr>
+<tr class="odd">
+<td>B+</td>
+<td>87–89</td>
+<td></td>
+<td>C</td>
+<td>73–76</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>83–86</td>
+<td></td>
+<td>C–</td>
+<td>70–72</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td>F</td>
+<td>Below 70</td>
+</tr>
+</tbody>
+</table>
+<p>This course uses plus and minus grades. Final percentages are rounded to the nearest whole number. The Graduate School requires at least a C– in any course that counts toward a degree; your program may require more.</p>
+<p><strong>Feedback.</strong> I aim to return graded work within two weeks, so you can use the comments on the next assignment.</p>
+</section>
+</section>
+<section id="course-policies" class="level2">
+<h2 class="anchored" data-anchor-id="course-policies">Course policies</h2>
+<section id="late-work" class="level3">
+<h3 class="anchored" data-anchor-id="late-work">Late work</h3>
+<p>Homework is not accepted late, so that everyone can get prompt feedback. If you know about a conflict, such as a conference or family obligation, ask for an extension at least one week before the due date. Late work because of an emergency is accepted; contact me as soon as you can.</p>
+</section>
+<section id="attendance-and-absences" class="level3">
+<h3 class="anchored" data-anchor-id="attendance-and-absences">Attendance and absences</h3>
+<p>Live meetings are short and built around working together, so please plan to attend all of them. Attendance is not graded. If you must miss one, tell me beforehand when possible and use the Notification of Absence tool in Canvas. You are responsible for that week’s activity.</p>
+<p>The Graduate School requires you to attend the first meeting on January 12. If you cannot, contact me before then to say you plan to stay in the course. A student who neither attends nor contacts me may be dropped from the roll.</p>
+<p>The April 20 poster session is a graded event. Tell me as early as possible if you have a conflict.</p>
+</section>
+<section id="use-of-artificial-intelligence" class="level3">
+<h3 class="anchored" data-anchor-id="use-of-artificial-intelligence">Use of artificial intelligence</h3>
+<p>AI is built into this course. The course agent writes and runs R code for you. <strong>You make the modeling decisions, and you explain what they mean.</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 80%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Allowed</strong></td>
+<td>Using the course agent to write, run, check and explain code; asking it questions about a method; using spelling and grammar checkers</td>
+</tr>
+<tr class="even">
+<td><strong>Not allowed</strong></td>
+<td>Having any AI tool choose your model for you, write your interpretations or conclusions, or write homework or poster text that you submit as your own</td>
+</tr>
+<tr class="odd">
+<td><strong>Always required</strong></td>
+<td>A short note in each assignment saying which AI tools you used and for what; checking that the output is correct</td>
+</tr>
+</tbody>
+</table>
+<p>You are responsible for everything you submit. I may ask you to explain any part of your work in person, and your explanation can affect the grade. AI tools make mistakes, including confident ones, so check their claims against your output and the readings. Never give an AI tool data that could identify a person.</p>
+<p>This policy exists because AI can now write the code, but it cannot take responsibility for whether a model makes sense. That judgment is what this course teaches. Suspected violations will be handled through the Academic Integrity process in the Graduate School Policies and Procedures Handbook.</p>
+</section>
+<section id="working-together" class="level3">
+<h3 class="anchored" data-anchor-id="working-together">Working together</h3>
+<p>Talk with classmates about ideas, models and output. Everything you submit must be your own writing and your own analysis.</p>
+</section>
+<section id="weather-and-emergencies" class="level3">
+<h3 class="anchored" data-anchor-id="weather-and-emergencies">Weather and emergencies</h3>
+<p>If class is canceled, any assignment due that day is due at the next class meeting unless I tell you otherwise by email or Canvas.</p>
+</section>
+<section id="incomplete-grades" class="level3">
+<h3 class="anchored" data-anchor-id="incomplete-grades">Incomplete grades</h3>
+<p>An incomplete is possible only when a small part of the work remains and you are likely to finish it successfully. Talk with me before the end of the semester.</p>
+</section>
+<section id="university-policies" class="level3">
+<h3 class="anchored" data-anchor-id="university-policies">University policies</h3>
+<p>Clemson’s policies on academic integrity, accessibility, Title IX and emergency preparedness appear in this course’s Simple Syllabus page in Canvas. If you need accommodations, contact Student Accessibility Services and then talk with me early in the semester.</p>
+</section>
+</section>
+<section id="schedule" class="level2">
+<h2 class="anchored" data-anchor-id="schedule">Schedule</h2>
+<p>Watch the videos and do the reading <strong>before</strong> the Tuesday shown. Topics may shift; changes will be announced in Canvas.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 11%">
+<col style="width: 37%">
+<col style="width: 22%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Week</th>
+<th>Tuesday</th>
+<th>Topic</th>
+<th>Reading</th>
+<th>Homework</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td>Jan 12</td>
+<td>Course launch and software setup</td>
+<td>None</td>
+<td></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td>Jan 19</td>
+<td>Introduction to latent trait measurement models</td>
+<td>Brown Chs. 1–2</td>
+<td>HW1 assigned</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td>Jan 26</td>
+<td>Classical test theory and exploratory factor analysis</td>
+<td>McDonald Ch. 5</td>
+<td></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td>Feb 2</td>
+<td>Path analysis 1: building the model</td>
+<td>Kaplan Ch. 2</td>
+<td><strong>HW1 due</strong>; HW2 assigned</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td>Feb 9</td>
+<td>Path analysis 2: evaluating the model</td>
+<td>None</td>
+<td></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td>Feb 16</td>
+<td>Confirmatory factor analysis 1: specification</td>
+<td>Brown Ch. 3</td>
+<td><strong>HW2 due</strong>; HW3 assigned</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td>Feb 23</td>
+<td>Confirmatory factor analysis 2: estimation and fit</td>
+<td>Brown Ch. 4</td>
+<td></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td>Mar 2</td>
+<td>Confirmatory factor analysis 3: full example and reliability</td>
+<td>Brown Ch. 5</td>
+<td><strong>HW3 due</strong>; HW4 assigned; own data in hand</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">9</td>
+<td>Mar 9</td>
+<td>Binary item response theory</td>
+<td>Embretson &amp; Reise Ch. 4</td>
+<td></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;"></td>
+<td>Mar 16</td>
+<td><strong>Spring break: no meeting</strong> (March 15–19)</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td>Mar 23</td>
+<td>Polytomous item response theory</td>
+<td>Embretson &amp; Reise Ch. 5</td>
+<td><strong>HW4 due</strong>; HW5 assigned</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">11</td>
+<td>Mar 30</td>
+<td>Higher-order and method factors</td>
+<td>Brown Ch. 6</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">12</td>
+<td>Apr 6</td>
+<td>Measurement invariance and differential item functioning</td>
+<td>Vandenberg &amp; Lance; Brown Ch. 7</td>
+<td><strong>HW5 due</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">13</td>
+<td>Apr 13</td>
+<td>Structural equation modeling; project check-in</td>
+<td>Kaplan Chs. 3–4</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">14</td>
+<td>Apr 20</td>
+<td><strong>Project poster session</strong></td>
+<td>None</td>
+<td><strong>Poster due</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>University dates:</strong> last day to add a class, January 12; last day to drop without a W, January 20; last day to withdraw without a final grade, March 12.</p>
+</section>
+<section id="acknowledgment" class="level2">
+<h2 class="anchored" data-anchor-id="acknowledgment">Acknowledgment</h2>
+<p>Some course materials were created by or with <a href="https://www.lesahoffman.com">Lesa Hoffman</a> and are used with her permission.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

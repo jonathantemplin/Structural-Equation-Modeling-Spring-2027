@@ -1,0 +1,55 @@
+---
+title: "Homework and project"
+format:
+  html:
+    css: styles.css
+    toc-depth: 2
+---
+
+All homework is due in Canvas **before class (7:50 pm)** on the date shown. Late work is not accepted except in an emergency, or when you ask for an extension at least one week ahead. See the [syllabus](syllabus.qmd#late-work).
+
+## Dates
+
+::: table-scroll
+
+| Assignment | Assigned | Due | What you will do | Data | Weight |
+|--------|-----|-----|------------------|------|---:|
+| Homework 1 | Jan 19 | **Feb 2** | Review the evidence behind your chosen instrument | None needed | 12% |
+| Homework 2 | Feb 2 | **Feb 16** | Path analysis | Supplied | 12% |
+| Homework 3 | Feb 16 | **Mar 2** | Confirmatory factor analysis | Supplied | 12% |
+| Homework 4 | Mar 2 | **Mar 23** | Confirmatory factor analysis | Your own | 12% |
+| Homework 5 | Mar 23 | **Apr 6** | Item response theory | Your own | 12% |
+| Project poster | | **Apr 20** | Present your instrument and results live | Your own | 40% |
+
+:::
+
+Instructions for each assignment will be posted when it is assigned.
+
+## Your own data
+
+You need your own item-level data: one row for each person and one column for each item, not only total scores.
+
+- **How many items:** at least six that measure one trait, or enough for a testable two-factor model
+- **What kind:** binary or ordinal answers, such as yes/no or a rating scale
+- **When:** choose the instrument by **January 19** and have the data in hand by **March 2**
+- **Privacy:** use only data you have permission to use. Remove names and other identifying information before you open the data with any AI tool
+
+Public data are fine. Places to look:
+
+- [International Personality Item Pool](https://ipip.ori.org)
+- [ICPSR](https://www.icpsr.umich.edu)
+- [Harvard Dataverse](https://dataverse.harvard.edu)
+
+No class dataset is offered as a substitute, so talk with me early if finding data is a problem.
+
+## How the pieces connect
+
+1. **Homework 1** asks what is already known about your instrument.
+2. **Homework 4 and 5** test it with your data, in two different ways.
+3. **The poster** brings those results together and corrects anything the feedback turned up.
+
+Homework 2 and 3 use supplied data, so you can practice each method before you use it on your own.
+
+## Using AI
+
+The course agent may write and run R code for you. You choose the models, write the interpretations yourself, and say in each assignment which AI tools you used and for what. The [syllabus](syllabus.qmd#use-of-artificial-intelligence) has the full policy.

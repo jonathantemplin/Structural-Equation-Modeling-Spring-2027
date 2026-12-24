@@ -3,6 +3,8 @@ project:
   output-dir: docs
   render:
     - index.qmd
+    - syllabus.qmd
+    - homework.qmd
   resources:
     - "_lectures"
     - "_homeworks"
@@ -10,6 +12,15 @@ project:
 
 website:
   title: "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)"
+  navbar:
+    title: "EDF 9840"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: homework.qmd
+        text: Homework and project
 
 format:
   html:

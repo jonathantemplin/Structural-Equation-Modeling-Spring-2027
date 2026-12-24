@@ -1,0 +1,13 @@
+/* Clemson colors: purple #522D80, orange #F56600. The darker orange is readable as link text on white. */
+h1, h2, h3 { color: #522D80; }
+h2 { border-bottom: 2px solid #F56600; padding-bottom: .3rem; }
+main a { color: #A84300; }
+main a:hover { color: #522D80; }
+table { border-collapse: collapse; width: 100%; }
+th { background: #522D80; color: #fff; }
+th, td { border: 1px solid #ddd; padding: .6rem .8rem !important; text-align: left; vertical-align: top; }
+.plain-header thead { display: none; }
+.table-scroll { overflow-x: auto; }
+.table-scroll table { min-width: 720px; }
+.logo { max-width: 260px; margin-bottom: 1rem; }
+.nav-footer { font-size: .9rem; }
