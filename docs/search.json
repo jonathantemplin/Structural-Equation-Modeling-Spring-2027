@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)",
+    "section": "",
+    "text": "In this course, you will learn to build, test and explain models for things we cannot observe directly, such as ability, attitudes and well-being. We start with regression and measurement error, move through path analysis, confirmatory factor analysis and item response theory, and finish by joining those pieces into full structural equation models. You will apply each step to an instrument you care about, using your own data.\nThe course meets live on Tuesdays and includes about two hours of recorded lecture each week, watched before the meeting. Evaluation is based on five homework assignments and an individual project that ends in a live poster session. There is no midterm and no final exam.\nNote: The materials in this course were created by both myself and Lesa Hoffman through years of collaboration. Materials created by Lesa are used with her permission."
+  },
+  {
+    "objectID": "index.html#course-objectives",
+    "href": "index.html#course-objectives",
+    "title": "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)",
+    "section": "",
+    "text": "In this course, you will learn to build, test and explain models for things we cannot observe directly, such as ability, attitudes and well-being. We start with regression and measurement error, move through path analysis, confirmatory factor analysis and item response theory, and finish by joining those pieces into full structural equation models. You will apply each step to an instrument you care about, using your own data.\nThe course meets live on Tuesdays and includes about two hours of recorded lecture each week, watched before the meeting. Evaluation is based on five homework assignments and an individual project that ends in a live poster session. There is no midterm and no final exam.\nNote: The materials in this course were created by both myself and Lesa Hoffman through years of collaboration. Materials created by Lesa are used with her permission."
+  },
+  {
+    "objectID": "index.html#course-readings",
+    "href": "index.html#course-readings",
+    "title": "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)",
+    "section": "Course Readings",
+    "text": "Course Readings\nThe course will provide all readings on our course Canvas site."
+  },
+  {
+    "objectID": "index.html#software",
+    "href": "index.html#software",
+    "title": "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)",
+    "section": "Software",
+    "text": "Software\nWe use R with the lavaan package, Quarto, and Visual Studio Code. All are free. We will set them up together at the first meeting on January 12.\n\n\n\nResource\nLink\n\n\n\n\nlavaan tutorial\nhttps://lavaan.ugent.be/tutorial/\n\n\nR for Data Science (Intro R E-book)\nhttps://r4ds.hadley.nz\n\n\nAdvanced R (next steps in R E-book)\nhttps://adv-r.hadley.nz\n\n\nrig (R Installation Manager)\nhttps://github.com/r-lib/rig\n\n\nQuarto guide\nhttps://quarto.org/docs/guide/"
+  },
+  {
+    "objectID": "index.html#course-details",
+    "href": "index.html#course-details",
+    "title": "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)",
+    "section": "Course Details",
+    "text": "Course Details\n\n\n\nInstructor:\nJonathan Templin\n\n\nemail:\njtempli@clemson.edu\n\n\nCourse website:\nhttps://jonathantemplin.github.io/Structural-Equation-Modeling-Spring-2027/\n\n\nCourse repo:\nhttps://github.com/jonathantemplin/Structural-Equation-Modeling-Spring-2027\n\n\nOffice:\n213C Tillman Hall\n\n\nClassroom:\n106 Tillman Hall\n\n\nLive meetings:\nTuesdays, 7:50pm-8:45pm, starting January 12, 2027\n\n\nOnline portion:\nAbout two hours of recorded lecture each week, watched before the Tuesday meeting\n\n\nInstructor Office Hours:\nM 2:00pm-4:00pm via Zoom (link in Canvas)"
+  },
+  {
+    "objectID": "index.html#lecture-and-class-files-and-links",
+    "href": "index.html#lecture-and-class-files-and-links",
+    "title": "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)",
+    "section": "Lecture and Class Files and Links",
+    "text": "Lecture and Class Files and Links\nWatch the videos and do the reading before the Tuesday shown. Homework is due in Canvas before class (7:50pm) on the date shown. Lecture slides, R syntax, data files and videos will be posted here week by week. Topics may shift during the semester; changes will be announced in Canvas.\n\n\n\n\n\n\n\n\n\n\nDate\nTopic\nReadings/Materials\nAssignments\n\n\n\n\n12 Jan\nCourse Launch and Software Setup\nReadings\n\nNone\n\n\nMaterials\n\nPosted before class\n\n\n\n\n19 Jan\nIntroduction to Latent Trait Measurement Models\nReadings\n\nBrown (2015) Chs. 1-2\n\n\nMaterials\n\nPosted before class\n\nHW1 assigned\n\n\n26 Jan\nClassical Test Theory and Exploratory Factor Analysis\nReadings\n\nMcDonald (1999) Ch. 5\n\n\nMaterials\n\nPosted before class\n\n\n\n\n02 Feb\nPath Analysis 1: Building the Model\nReadings\n\nKaplan (2009) Ch. 2\n\n\nMaterials\n\nPosted before class\n\nHW1 due; HW2 assigned\n\n\n09 Feb\nPath Analysis 2: Evaluating the Model\nReadings\n\nNone\n\n\nMaterials\n\nPosted before class\n\n\n\n\n16 Feb\nConfirmatory Factor Analysis 1: Specification\nReadings\n\nBrown (2015) Ch. 3\n\n\nMaterials\n\nPosted before class\n\nHW2 due; HW3 assigned\n\n\n23 Feb\nConfirmatory Factor Analysis 2: Estimation and Fit\nReadings\n\nBrown (2015) Ch. 4\n\n\nMaterials\n\nPosted before class\n\n\n\n\n02 Mar\nConfirmatory Factor Analysis 3: Full Example and Reliability\nReadings\n\nBrown (2015) Ch. 5\n\n\nMaterials\n\nPosted before class\n\nHW3 due; HW4 assigned; own data in hand\n\n\n09 Mar\nBinary Item Response Theory\nReadings\n\nEmbretson & Reise (2000) Ch. 4\n\n\nMaterials\n\nPosted before class\n\n\n\n\n16 Mar\nSpring Break: No Meeting\n\n\n\n\n23 Mar\nPolytomous Item Response Theory\nReadings\n\nEmbretson & Reise (2000) Ch. 5\n\n\nMaterials\n\nPosted before class\n\nHW4 due; HW5 assigned\n\n\n30 Mar\nHigher-Order and Method Factors\nReadings\n\nBrown (2015) Ch. 6\n\n\nMaterials\n\nPosted before class\n\n\n\n\n06 Apr\nMeasurement Invariance and Differential Item Functioning\nReadings\n\nVandenberg & Lance (2000); Brown (2015) Ch. 7\n\n\nMaterials\n\nPosted before class\n\nHW5 due\n\n\n13 Apr\nStructural Equation Modeling\nReadings\n\nKaplan (2009) Chs. 3-4\n\n\nMaterials\n\nPosted before class\n\nProject check-in\n\n\n20 Apr\nProject Poster Session\nReadings\n\nNone\n\nPoster due"
+  }
+]

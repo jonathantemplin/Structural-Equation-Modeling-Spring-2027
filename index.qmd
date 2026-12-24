@@ -1,0 +1,208 @@
+---
+title: "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)"
+---
+
+## Course Objectives
+
+In this course, you will learn to build, test and explain models for things we cannot observe directly, such as ability, attitudes and well-being. We start with regression and measurement error, move through path analysis, confirmatory factor analysis and item response theory, and finish by joining those pieces into full structural equation models. You will apply each step to an instrument you care about, using your own data.
+
+The course meets live on Tuesdays and includes about two hours of recorded lecture each week, watched before the meeting. Evaluation is based on five homework assignments and an individual project that ends in a live poster session. There is no midterm and no final exam.
+
+Note: The materials in this course were created by both myself and [Lesa Hoffman](https://www.lesahoffman.com) through years of collaboration. Materials created by Lesa are used with her permission.
+
+## Course Readings
+
+The course will provide all readings on our course Canvas site.
+
+## Software
+
+We use R with the `lavaan` package, Quarto, and Visual Studio Code. All are free. We will set them up together at the first meeting on January 12.
+
+| Resource                            | Link                                  |
+|-------------------------------------|---------------------------------------|
+| lavaan tutorial                     | <https://lavaan.ugent.be/tutorial/>   |
+| R for Data Science (Intro R E-book) | <https://r4ds.hadley.nz>              |
+| Advanced R (next steps in R E-book) | <https://adv-r.hadley.nz>             |
+| rig (R Installation Manager)        | <https://github.com/r-lib/rig>        |
+| Quarto guide                        | <https://quarto.org/docs/guide/>      |
+
+## Course Details
+
++--------------------------+-----------------------------------------------------------------------------------+
+| Instructor:              | Jonathan Templin                                                                  |
++--------------------------+-----------------------------------------------------------------------------------+
+| email:                   | [jtempli\@clemson.edu](mailto:jtempli@clemson.edu)                                |
++--------------------------+-----------------------------------------------------------------------------------+
+| Course website:          | <https://jonathantemplin.github.io/Structural-Equation-Modeling-Spring-2027/>     |
++--------------------------+-----------------------------------------------------------------------------------+
+| Course repo:             | <https://github.com/jonathantemplin/Structural-Equation-Modeling-Spring-2027>     |
++--------------------------+-----------------------------------------------------------------------------------+
+| Office:                  | 213C Tillman Hall                                                                 |
++--------------------------+-----------------------------------------------------------------------------------+
+| Classroom:               | 106 Tillman Hall                                                                  |
++--------------------------+-----------------------------------------------------------------------------------+
+| Live meetings:           | Tuesdays, 7:50pm-8:45pm, starting January 12, 2027                                |
++--------------------------+-----------------------------------------------------------------------------------+
+| Online portion:          | About two hours of recorded lecture each week, watched before the Tuesday meeting |
++--------------------------+-----------------------------------------------------------------------------------+
+| Instructor Office Hours: | M 2:00pm-4:00pm via Zoom (link in Canvas)                                         |
++--------------------------+-----------------------------------------------------------------------------------+
+
+## Lecture and Class Files and Links
+
+Watch the videos and do the reading **before** the Tuesday shown. Homework is due in Canvas before class (7:50pm) on the date shown. Lecture slides, R syntax, data files and videos will be posted here week by week. Topics may shift during the semester; changes will be announced in Canvas.
+
+```{=html}
+<style>
+table {
+  border-collapse: collapse;
+  width: 100%;
+  border: 1px solid #ddd;
+}
+
+th, td {
+  text-align: left;
+  padding: 16px;
+}
+</style>
+```
+
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| # Date | # Topic                                                      | # Readings/Materials                              | # Assignments                               |
++========+==============================================================+===================================================+=============================================+
+| 12 Jan | Course Launch and Software Setup                             | **Readings**                                      |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   None                                          |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 19 Jan | Introduction to Latent Trait Measurement Models              | **Readings**                                      | HW1 assigned                                |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Brown (2015) Chs. 1-2                         |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 26 Jan | Classical Test Theory and Exploratory Factor Analysis        | **Readings**                                      |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   McDonald (1999) Ch. 5                         |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 02 Feb | Path Analysis 1: Building the Model                          | **Readings**                                      | **HW1 due**; HW2 assigned                   |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Kaplan (2009) Ch. 2                           |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 09 Feb | Path Analysis 2: Evaluating the Model                        | **Readings**                                      |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   None                                          |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 16 Feb | Confirmatory Factor Analysis 1: Specification                | **Readings**                                      | **HW2 due**; HW3 assigned                   |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Brown (2015) Ch. 3                            |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 23 Feb | Confirmatory Factor Analysis 2: Estimation and Fit           | **Readings**                                      |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Brown (2015) Ch. 4                            |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 02 Mar | Confirmatory Factor Analysis 3: Full Example and Reliability | **Readings**                                      | **HW3 due**; HW4 assigned; own data in hand |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Brown (2015) Ch. 5                            |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 09 Mar | Binary Item Response Theory                                  | **Readings**                                      |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Embretson & Reise (2000) Ch. 4                |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 16 Mar | **Spring Break: No Meeting**                                 |                                                   |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 23 Mar | Polytomous Item Response Theory                              | **Readings**                                      | **HW4 due**; HW5 assigned                   |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Embretson & Reise (2000) Ch. 5                |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 30 Mar | Higher-Order and Method Factors                              | **Readings**                                      |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Brown (2015) Ch. 6                            |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 06 Apr | Measurement Invariance and Differential Item Functioning     | **Readings**                                      | **HW5 due**                                 |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Vandenberg & Lance (2000); Brown (2015) Ch. 7 |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 13 Apr | Structural Equation Modeling                                 | **Readings**                                      | Project check-in                            |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Kaplan (2009) Chs. 3-4                        |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | <hr>                                              |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | **Materials**                                     |                                             |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   Posted before class                           |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+
+| 20 Apr | **Project Poster Session**                                   | **Readings**                                      | **Poster due**                              |
+|        |                                                              |                                                   |                                             |
+|        |                                                              | -   None                                          |                                             |
++--------+--------------------------------------------------------------+---------------------------------------------------+---------------------------------------------+

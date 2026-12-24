@@ -1,0 +1,19 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+  resources:
+    - "_lectures"
+    - "_homeworks"
+    - "_syllabus"
+
+website:
+  title: "Advanced Structural Equation Modeling (Spring 2027; Clemson University: EDF 9840)"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+
+editor: visual
