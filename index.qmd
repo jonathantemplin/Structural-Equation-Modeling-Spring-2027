@@ -45,7 +45,7 @@ We use R with the `lavaan` package, Quarto, and Visual Studio Code. All are free
 +--------------------------+-----------------------------------------------------------------------------------+
 | Online portion:          | About two hours of recorded lecture each week, watched before the Tuesday meeting |
 +--------------------------+-----------------------------------------------------------------------------------+
-| Instructor Office Hours: | M 2:00pm-4:00pm via Zoom (link in Canvas)                                         |
+| Instructor Office Hours: | By appointment                                                                    |
 +--------------------------+-----------------------------------------------------------------------------------+
 
 ## Lecture and Class Files and Links
