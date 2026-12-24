@@ -53,4 +53,6 @@ Homework 2 and 3 use supplied data, so you can practice each method before you u
 
 ## Using AI
 
-The course agent may write and run R code for you. You choose the models, write the interpretations yourself, and say in each assignment which AI tools you used and for what. The [syllabus](syllabus.qmd#use-of-artificial-intelligence) has the full policy.
+**Do not use any AI tool, including the course agent, on a Formative Assessment.**
+
+For homework and the project, the course agent may write and run R code for you. You choose the models, write the interpretations yourself, and say in each assignment which AI tools you used and for what. The [syllabus](syllabus.qmd#use-of-artificial-intelligence) has the full policy.

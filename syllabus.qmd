@@ -84,7 +84,7 @@ After completing this course, you will be able to:
 
 The five homeworks count for 35% in total. There is no midterm and no final exam.
 
-**Formative Assessments** are short Canvas quizzes with five multiple-choice questions about that week’s recorded lecture, including some `lavaan` syntax. There is one for each lecture week, from January 19 to April 13, and each is due before class (7:50 pm) on Tuesday. All 12 count equally. They show both of us what is clear and what to work on in the live meeting.
+**Formative Assessments** are short Canvas quizzes with five multiple-choice questions about that week’s recorded lecture, including some `lavaan` syntax. There is one for each lecture week, from January 19 to April 13, and each is due before class (7:50 pm) on Tuesday. All 12 count equally. Do not use AI tools on them. They show both of us what is clear and what to work on in the live meeting.
 
 **Homework** is due in Canvas before class (7:50 pm) on the date shown. HW4 has an extra week because of spring break. Writing quality counts, because explaining a model is part of the skill.
 
@@ -125,8 +125,8 @@ AI is built into this course. The course agent writes and runs R code for you. *
 | | |
 |-----|--------------------|
 | **Allowed** | Using the course agent to write, run, check and explain code; asking it questions about a method; using spelling and grammar checkers |
-| **Not allowed** | Having any AI tool choose your model for you, write your interpretations or conclusions, or write homework or poster text that you submit as your own |
-| **Always required** | A short note in each assignment saying which AI tools you used and for what; checking that the output is correct |
+| **Not allowed** | Using any AI tool, including the course agent, on a Formative Assessment; having any AI tool choose your model for you, write your interpretations or conclusions, or write homework or poster text that you submit as your own |
+| **Always required** | A short note in each homework and the project saying which AI tools you used and for what; checking that the output is correct |
 
 : {tbl-colwidths="[20,80]"}
 
